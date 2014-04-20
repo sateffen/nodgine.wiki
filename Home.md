@@ -21,3 +21,8 @@ Here you find your input for everything important around the nodgine.
 * $SERVICE
 * $LOGGER
 
+### Useful classes ###
+* gzip-compressor
+* cookie parser
+* get parser
+* post parser
