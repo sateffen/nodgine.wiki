@@ -10,7 +10,7 @@ function (request, response, args) {
 }
 `
 
-The request and response objects are described a little later at this page, simply scroll down. The _args_ argument comes from [HERE](https://github.com/sateffen/nodgine/wiki/The-route-path).
+The request and response objects are described a little later at this page, simply scroll down. The _args_ argument comes from the URI variables.
 
 ## The servlet structure ##
 TBD
