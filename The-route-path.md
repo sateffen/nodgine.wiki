@@ -1,10 +1,10 @@
-The concept of defining a route is not reinvented in this project. Actually, it's the same algorithm express uses, so if you're familiar with defining routes in express, you can use this knowledge.
+The concept of defining a route-path is not reinvented in this project. Actually, it's the same algorithm express uses, so if you're familiar with defining routes in express, you can use this knowledge.
 
 ## What is a route ##
-There is only one method, where you have to define a route: The _$ROUTER.addRoute(route, controller)_ method. In this method the _route_ argument is a string defining, which called URI shall be routed to the given controller.
+There is only one method, where you have to define a route: The _$ROUTER.addRoute(routepath, controller)_ method. In this method the _routepath_ argument is a string defining, which called URI shall be routed to the given route-controller.
 
 ## What does a route look like ##
-A route looks exactly like the URI, the user shell use in his browser, with some extra features: You can define variable elements in the route. But, let's start from the beginning: Imagine, we want to define route, to an FAQ page. The URI should look like 
+A route-path looks exactly like the URI, the user shell use in his browser, with some extra features: You can define variable elements in the route. But, let's start from the beginning: Imagine, we want to define route, to an FAQ page. The URI should look like 
 
 > /faq
 
