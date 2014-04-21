@@ -1,4 +1,4 @@
-In this section you should learn, how to write a route-controller. A route-controller receives a request, a response and the URI arguments, and generates an answer for the client from this.
+In this section you will learn, how to write a route-controller. A route-controller receives a request, a response and the URI arguments, and generates an answer for the client from this.
 
 There are two different structures of a route-controller. The reason for this is pretty simple: YOU should choose, which is the better one. I'm not the guy telling you how to style your code, so I'll give you the choice. Let's call the first structure the traditional one, the second is the servlet one.
 
