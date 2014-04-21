@@ -14,7 +14,9 @@ Here you find your input for everything important around the nodgine.
 ### How To ###
 * Using load-paths
 * Using services
-* Writing a route-controller
+* [Writing a route-controller](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller)
+    * [Traditional](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller#the-traditional-structure)
+    * [Servlet](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller#the-servlet-structure)
 * Writing a preprocessor
 * Writing a postprocessor
 
