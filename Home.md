@@ -1,6 +1,6 @@
 Welcome to the nodgine wiki!
 
-Here you find your input for everything important around the nodgine. 
+Here you'll find your input for everything important around the nodgine. 
 
 ***
 
