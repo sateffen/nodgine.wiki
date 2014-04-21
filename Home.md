@@ -10,6 +10,9 @@ Here you find your input for everything important around the nodgine.
 
 ### General ###
 * What is the nodgine
+* What are preprocessor and postprocessor
+* What is a service
+* What is a load-path
 
 ### How To ###
 * Using load-paths
