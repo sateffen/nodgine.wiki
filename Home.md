@@ -4,13 +4,13 @@ Here you'll find your input for everything important around the nodgine.
 
 ***
 
-**This wiki is work in progress. Every TBD (= To Be Done) will get done, every page will get written. Give me some time**
+**This wiki is work in progress. Every TODO will get done, every page will get written. Give me some time**
 
 ***
 
 ### General ###
 * What is the nodgine
-* What are preprocessor and postprocessor
+* What are the preprocessor and the postprocessor
 * What is a service
 * What is a load-path
 * What is a route-controller
