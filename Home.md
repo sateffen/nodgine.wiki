@@ -2,7 +2,11 @@ Welcome to the nodgine wiki!
 
 Here you find your input for everything important around the nodgine. 
 
-# This wiki is work in progress. Every TBD (= To Be Done) will get done, every page will get written. Give me some time #
+***
+
+**This wiki is work in progress. Every TBD (= To Be Done) will get done, every page will get written. Give me some time**
+
+***
 
 ### General ###
 * What is the nodgine
