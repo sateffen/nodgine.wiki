@@ -42,6 +42,7 @@ Example:
 
     function(request, response, args, callback) {
         request.writeHead(404);
+        request.write('no');
         callback(true);
     }
 
