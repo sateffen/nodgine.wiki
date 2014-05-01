@@ -1,5 +1,6 @@
 In this section you will learn, how to write a preprocessor. A preprocessor receives every request and can do anything like a route-controller, but has some dos and donts, too.
 
+## Structure of a preprocessor ##
 There is one simple way to structure your preprocessor: It is a function. Every preprocessor has to be a function, receiving four arguments, so the basic structure of every single preprocessor should look like this:
 
     function(request, response, args, callback) {
