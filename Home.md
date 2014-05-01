@@ -41,4 +41,4 @@ Here you'll find your input for everything important around the nodgine.
 * post parser
 
 ## Changelog ##
-* [for 0.1](https://github.com/sateffen/nodgine/wiki/Changelog-for-0.1)
+* [Version 0.1](https://github.com/sateffen/nodgine/wiki/Changelog-for-0.1)
