@@ -21,7 +21,9 @@ Here you'll find your input for everything important around the nodgine.
 * [Writing a route-controller](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller)
     * [Traditional](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller#the-traditional-structure)
     * [Servlet](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller#the-servlet-structure)
-* Writing a preprocessor
+* [Writing a preprocessor](https://github.com/sateffen/nodgine/wiki/Writing-a-preprocessor)
+    * [Structure of a preprocessor](https://github.com/sateffen/nodgine/wiki/Writing-a-preprocessor#structure-of-a-preprocessor)
+    * [Finishing a request](https://github.com/sateffen/nodgine/wiki/Writing-a-preprocessor#finishing-a-request)
 * Writing a postprocessor
 * Using the predefined Grunt-tasks
 
