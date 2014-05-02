@@ -33,6 +33,8 @@ Here you'll find your input for everything important around the nodgine.
 * $ROUTER
 * $SERVICE
 * $LOGGER
+* request
+* response
 
 ### Useful classes ###
 * gzip-compressor
