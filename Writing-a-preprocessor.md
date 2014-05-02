@@ -16,7 +16,7 @@ The request argument is the first one. This is the request object of the current
 The response argument is the second one. This is the response object of the current request, with all functionality. You can write the first bytes to the response or even answer the request, without passing it to the route-controller.
 
 ### args ###
-The args argument is the third one. This is an object with key-value pairs of the variables you defined in the route, which will get passed to the route-controller. You could pass your own arguments here to the 
+The args argument is the third one. This is an object with key-value pairs of the variables you defined in the route, which will get passed to the route-controller.
 
 ### callback ###
 The callback argument is the fourth and last one. This is the connection back to the routing system. If you are finished with all your work, simply call the callback without arguments. If you'll pass a trueish value back, this will stop the route from beeing executed. More information on this, in the next part.
