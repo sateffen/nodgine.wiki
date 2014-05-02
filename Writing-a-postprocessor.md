@@ -1,6 +1,6 @@
 In this section you will learn, how to write a postprocessor. A postprocessor receives every request after it got finished. They can add or remove content, they can modify the content or even use the content to render templates, it's all up to you.
 
-## Structure ##
+## Structure of a postprocessor ##
 There is one simple way to structure your postprocessor: It is a function. Every postprocessor has to be a function, receiving four arguments, so the basic structure of every single postprocessor should look like this:
 
     function(request, response, args, callback) {
