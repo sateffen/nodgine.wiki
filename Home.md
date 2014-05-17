@@ -8,6 +8,10 @@ Here you'll find your input for everything important around the nodgine.
 
 ***
 
+If you have any questions, something that is not clear or is even missing, write a [ticket](https://github.com/sateffen/nodgine/issues) and ask.
+
+***
+
 ### General ###
 * What is the nodgine
 * What are the preprocessor and the postprocessor
