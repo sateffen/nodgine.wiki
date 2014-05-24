@@ -16,6 +16,35 @@ The `require()` is just used to seperate the service controller away, so the cod
 
 Now there are three services registered, each of them belongs to another type of sensor-group. If another controller needs the temperature sensors, he'll request for the id "tempSensors", if the controller needs all sensors available in the system, he'll ask for all services with the type "sensors".
 
-***
+### Asking for services ###
 
-TODO: Write the rest
+So, normaly you want to access the registered services, too. There are two ways to do so, both are inspired by the usual DOM-API.
+
+The first way is to get a single service by his id. If you want to get the "tempSensors" service, you'll call:
+
+    $SERVICE.getServiceById('tempSensors');
+
+In return you'll get the service registered with this name, in this case this would be like calling `require('tempSensorService.js')` directly, but independend from the current location of your file. If the id doesn't exist, you'll get an `undefined`.
+
+The second way is to request a list of services with given type. To do so, you have to call:
+
+    $SERVICE.getServicesByType('sensors');
+
+In return you'll get an array containing objects, that look like:
+
+    {
+        id: 'tempSensors',
+        type: 'sensors',
+        controller: <your service> // = require('tempSensorService.js')
+    }
+
+### Important to know ###
+
+There are some important things you should know:
+
+- The type is **not** case sensetive. So if you use "SENSORS", "sensors", or "SenSorS", it's all the same.
+- How ever, thats **not** the case with ids. An id is case sensetive. So "sensor" is something different than "Sensor".
+
+### Emitted events ###
+
+TODO: Write this
