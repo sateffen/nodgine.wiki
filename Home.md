@@ -21,7 +21,9 @@ If you have any questions, something that is not clear or is even missing, write
 
 ### How To ###
 * Using load-paths
-* Using services
+* [Using services](https://github.com/sateffen/nodgine/wiki/Using-Services)
+    * [Adding services](https://github.com/sateffen/nodgine/wiki/Using-Services#adding-services)
+    * TODO: Finish this section
 * [Writing a route-controller](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller)
     * [Traditional](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller#the-traditional-structure)
     * [Servlet](https://github.com/sateffen/nodgine/wiki/Writing-a-route-controller#the-servlet-structure)
