@@ -20,6 +20,7 @@ If you have any questions, something that is not clear or is even missing, write
 * What is a route-controller
 
 ### How To ###
+* Configure the nodgine with JSON
 * Using load-paths
 * [Using services](https://github.com/sateffen/nodgine/wiki/Using-Services)
     * [Adding services](https://github.com/sateffen/nodgine/wiki/Using-Services#adding-services)
