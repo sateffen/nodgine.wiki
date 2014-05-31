@@ -47,4 +47,32 @@ There are some important things you should know:
 
 ### Emitted events ###
 
-TODO: Write this
+So, sometimes you want to register and unregister services at runtime, dynamically. Maybe you added a new sensor in your webinterface, a distance sensor, and it's now added as new service into your system. Or, the other way around, you remove the vibration sensors. How should all the controllers using this service recognize?
+
+So, to recognize new services or removal of old ones, there is a nice way: Every time such a thing happens, it's an event. So, the `$SERVICE` object emits events every time a service registeres or unregisteres. The events are called
+
+* serviceRegistered
+* serviceUnregistered
+
+Both events send out two params with them:
+
+1. The type of the added/removed service
+2. The ID of the added/removed service
+
+By those you can decide, whether you want to use the controller, or remove it, cause the system removed it. In example:
+
+    $SERVICE.on('serviceRegistered', function (type, id) {
+        if (type === 'sensor') {
+            var service = $SERVICE.getServiceById(id);
+            serviceControllerArray.push(service);
+        }
+    });
+
+    $SERVICE.on('serviceUnregistered', function (type, id) {
+        if (type === 'sensor') {
+            var service = $SERVICE.getServiceById(id);
+            serviceControllerArray.filter(function(a) {
+                return a != service;
+            });
+        }
+    });
