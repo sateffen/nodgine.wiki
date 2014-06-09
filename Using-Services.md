@@ -1,6 +1,6 @@
 In this section you will learn, how to use services. A service is any piece of business logic in any form you like. 
 
-A service itself is identified by an id and a type. The id is a unique name for the service in your application. The type is a name of a group, where the service belongs to. There are a lot of use cases, which should be covered with this API. If you feel like something is missing, let me know with a ticket in the issue tracking.
+A service itself is identified by an id and a type. The id is a unique name for the service in your application. The type is a name of a group, where the service belongs to. There are a lot of use cases, which should be covered with this API. If you feel like something is missing, let me know with a [ticket in the issue tracking](https://github.com/sateffen/nodgine/issues).
 
 ### Adding services ###
 
