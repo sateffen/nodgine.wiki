@@ -7,7 +7,7 @@ There is one simple way to structure your postprocessor: It is a function. Every
     
     }
 
-So, there are four arguments, so let's see, what the heck this arguments are:
+So, there are four arguments, so let's see, what the heck these arguments are:
 
 ### request ###
 The request argument is the first one. This is the request object of the current event with, preprocessed by preprocessor and route-controller. Usually you won't find a reason to modify this anymore, just using their contents.
