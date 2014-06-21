@@ -1,9 +1,3 @@
-***
-
-_This is a preview_
-
-***
-
 This version is a minor update, mostly fixing bugs for the previous version. It's recommended to update, nothing will break, it's the opposite: More will work.
 
 I'll give some more power over the http server in this version, so you can add your own eventlistener for events like "updgrade" oder "checkContinue". This allows you to use websocket frameworks along with the nodgine.
