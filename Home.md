@@ -13,7 +13,7 @@ If you have any questions, something that is not clear or is even missing, write
 ***
 
 ### General ###
-* What is the nodgine
+* [What is the nodgine](https://github.com/sateffen/nodgine/wiki/What-is-the-nodgine)
 * What are the preprocessor and the postprocessor
 * What is a service
 * What is a load-path
