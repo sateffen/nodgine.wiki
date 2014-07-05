@@ -31,7 +31,7 @@ That's all. Now you can connect to your host at port 80 with a tool like *wscat*
 
 Now you can do everything you want with the WebSockets.
 
-## Using *socket.io* as WebSockets ##
+## Using *socket.io* for WebSockets ##
 
 Another famous library is [socket.io](http://socket.io/). With socket.io it's nearly the same. In version 1.0 of socket.io you can simply write:
 
