@@ -41,7 +41,10 @@ If you have any questions, something that is not clear or is even missing, write
     * [Deploying](https://github.com/sateffen/nodgine/wiki/Using-predefined-Grunt-tasks#deploying)
     * [Generating YUIDoc documentation](https://github.com/sateffen/nodgine/wiki/Using-predefined-Grunt-tasks#generating-yuidoc-documentation)
     * [Running the unittests](https://github.com/sateffen/nodgine/wiki/Using-predefined-Grunt-tasks#running-the-unittests)
-* Working with WebSockets
+* [Working with WebSockets](https://github.com/sateffen/nodgine/wiki/Working-with-WebSockets)
+    * [The general theory](https://github.com/sateffen/nodgine/wiki/Working-with-WebSockets#the-general-theory)
+    * [Using ws for WebSockets](https://github.com/sateffen/nodgine/wiki/Working-with-WebSockets#using-ws-for-websockets)
+    * [Using socket.io for WebSockets](https://github.com/sateffen/nodgine/wiki/Working-with-WebSockets#using-socketio-for-websockets)
 
 ### API Documentation ###
 * Nodgine
