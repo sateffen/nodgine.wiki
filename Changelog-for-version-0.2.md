@@ -1,6 +1,6 @@
 In this version some major new features are introduced, that need some rework of your existing code. But I think every change is a good one, and should help you to work better with the nodgine in future.
 
-## New features ##
+## Changes ##
 * **Runtime memory optimazion option**: Now it's possible to tell the system an interval, in that the order of the routes should be optimized mentioned in [issue #12](https://github.com/sateffen/nodgine/issues/12). By using the `$ROUTER.setOptimizationInterval(time)` function you can set an intervall that waits the given time in milliseconds to optimize the order of your routes.
 * **Introduced the preprocessor and the postprocessor**: Now it's possible to add preprocessors and postprocessors that will do their work at every incomming request and outgoing response. This enables you to do frequently done tasks at a central point, like checking if the session is valid or gzip the output.
 * **Added some default preprocessors and postprocessors**: Additionally, there are some default preprocessors and postprocessors added with the nodgine, so you can simply use them, without reinventing them. This default processors are: A GZIP-compressor and the GPC parsers (if you want to setup your own, now you can).
