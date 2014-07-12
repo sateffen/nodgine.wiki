@@ -16,7 +16,7 @@ If you have any questions, something that is not clear or is even missing, write
 * [What is the nodgine](https://github.com/sateffen/nodgine/wiki/What-is-the-nodgine)
 * What is a load-path
 * What are the preprocessor and the postprocessor
-* What is a route-controller
+* [What is a route-controller](https://github.com/sateffen/nodgine/wiki/What-is-a-route-controller)
 * [What is a service](https://github.com/sateffen/nodgine/wiki/What-is-a-service)
 
 ### How to ###
