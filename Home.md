@@ -22,6 +22,7 @@ If you have any questions, something that is not clear or is even missing, write
 ### How to ###
 * Configure the nodgine with JSON
 * Using load-paths
+* Using GET, POST and COOKIE data
 * [Using services](https://github.com/sateffen/nodgine/wiki/Using-Services)
     * [Adding services](https://github.com/sateffen/nodgine/wiki/Using-Services#adding-services)
     * [Asking for services](https://github.com/sateffen/nodgine/wiki/Using-Services#asking-for-services)
