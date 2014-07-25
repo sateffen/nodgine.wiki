@@ -6,6 +6,7 @@ So, accessing the raw data is pretty simple, here's an example for a function as
     function (request, response, args) {
         var rawGetData = request.get;
         var rawPostData = request.post;
+        var rawCookieData = request.cookie
     }
 
 So you can see, all important raw data are in the request object, just as intuitive as possible.
@@ -17,12 +18,5 @@ Some example preprocessors are packaged with the nodgine here:
 
 * [GET parser](https://github.com/sateffen/nodgine/blob/master/Lib/Nodgine/Preprocessor/Parser/Get.js)
 * [POST parser](https://github.com/sateffen/nodgine/blob/master/Lib/Nodgine/Preprocessor/Parser/Post.js)
+* [COOKIE parser](https://github.com/sateffen/nodgine/blob/master/Lib/Nodgine/Preprocessor/Parser/Cookie.js)
 
-## A cookie example ##
-For preprocessing cookies you can use the header for that:
-
-    function (request, response, args) {
-        var cookieData = request.headers.cookie;
-    }
-
-An example parser can be found [here](https://github.com/sateffen/nodgine/blob/master/Lib/Nodgine/Preprocessor/Parser/Cookie.js).
