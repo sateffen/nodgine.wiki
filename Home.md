@@ -25,7 +25,6 @@ If you have any questions, something that is not clear or is even missing, write
 * [Using GET, POST and COOKIE data](https://github.com/sateffen/nodgine/wiki/Using-GET,-POST-and-COOKIE-data)
     * [Accessing the raw-data](https://github.com/sateffen/nodgine/wiki/Using-GET,-POST-and-COOKIE-data#accessing-the-raw-data)
     * [Parsing the GET and POST](https://github.com/sateffen/nodgine/wiki/Using-GET,-POST-and-COOKIE-data#parsing-the-get-and-post)
-    * [A cookie example](https://github.com/sateffen/nodgine/wiki/Using-GET,-POST-and-COOKIE-data#a-cookie-example)
 * [Using services](https://github.com/sateffen/nodgine/wiki/Using-Services)
     * [Adding services](https://github.com/sateffen/nodgine/wiki/Using-Services#adding-services)
     * [Asking for services](https://github.com/sateffen/nodgine/wiki/Using-Services#asking-for-services)
