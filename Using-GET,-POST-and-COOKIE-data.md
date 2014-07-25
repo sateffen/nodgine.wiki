@@ -1,4 +1,4 @@
-So, in this section I want to show, how you can access the GET and POST data. The nodgine extracts the raw data and gives it to you
+So, in this section I want to show, how you can access the GET and POST data. The nodgine extracts the raw data and gives it to you.
 
 ## Accessing the raw-data ##
 So, accessing the raw data is pretty simple, here's an example for a function as route-controller accessing it:
