@@ -50,27 +50,27 @@ The last thing you have to know about such servlets: If there is no method that 
 ## Describing your URI ##
 So, it's cool to have your route-controller, but, what should you do with it? You need to add it as route with `$ROUTER.addRoute(uri, controller,caseSensitive)` to the nodgine. But, you just have got the route-controller, how the fudge do you describe the URI?
 
-First of all, you need to eat the fudge and enjoy it. Then, after this great taste, you need to think about, what your URI should look like. For creating it, there are four features included. For those of you knowing ExpressJS, you can use the exact same structure. You dont know the ExpressJS structure? Just go on:
+First of all, you need to eat the fudge and enjoy it. Then, after this great taste, you need to think about, what your URI should look like. For creating it, there are four features included. For those of you knowing ExpressJS, you can use the exact same structure. You don't know the ExpressJS structure? Just go on:
 
-First of all: The third argument for `$ROUTER.addRoute` is the case-sensitivity. Default is true. So if your URI is "*/test*", and the user calles "*/TEST*" it will be treeted the same. If you don't want this, pass a `false` as third argument.
+First of all: The third argument for `$ROUTER.addRoute` is the case-sensitivity. Default is true. So if your URI is "*/test*", and the user calls "*/TEST*" it will be treeted the same. If you don't want this, pass a `false` as third argument.
 
 ### The static part ###
-So, first of all there is a static part in the uri. You can write URIs like "*/test*" or "*/i/am/an/uri*". This static uri will only match their exact same counter-parts.
+So, first of all there is a static part in the URI. You can write URIs like "*/test*" or "*/i/am/an/uri*". This static URI will only match their exact same counter-parts.
 
 ### A variable ###
 So, as third argument for your route-controller I've described something called "args". I wrote this contains the arguments passed by the URI. But for having arguments passed with the URI, you have to define a variable.
 
-In the nodgine, you write it with a colon, just like "*/static/:variable*". If the user now calles the URI "*/static/easy*", you'll get as *args* an object, just looking like `{variable: "easy"}`. You can write as many variables as you want, but: variables are mandatory!!! If the user just calles "*/static*" this won't match up, cause the variable is missing. And a variable just can go to the next slash. So if the user calles "*/static/easy/andmore*", this will not match. Then you have to define your pattern like "*/static/:variable1/:variable2*". But for this there is an easier way, just go on.
+In the nodgine, you write it with a colon, just like "*/static/:variable*". If the user now calls the URI "*/static/easy*", you'll get as *args* an object, just looking like `{variable: "easy"}`. You can write as many variables as you want, but: variables are mandatory!!! If the user just calls "*/static*" this won't match up, cause the variable is missing. And a variable just can go to the next slash. So if the user calls "*/static/easy/andmore*", this will not match. Then you have to define your pattern like "*/static/:variable1/:variable2*". But for this there is an easier way, just go on.
 
 ### An optional variable ###
-Sometimes you do not want a mandatory variable in your URI, so there is an option to make a variable optional, just put a questionmark after the variablename: "*/static/:variable/:optional?*".
+Sometimes you do not want a mandatory variable in your URI, so there is an option to make a variable optional, just put a question mark after the variable name: "*/static/:variable/:optional?*".
 
-If the user now calles "*/static/easy*" your *args* object will look like `{variable: "easy", optional: undefined}`. If the user calles "*/static/easy/andmore*" you'll get `{variable: "easy", optional: "andmore"}`. But, if the user calles "*/static/easy/anymore/moremore*", this will not match as well.
+If the user now calls "*/static/easy*" your *args* object will look like `{variable: "easy", optional: undefined}`. If the user calls "*/static/easy/andmore*" you'll get `{variable: "easy", optional: "andmore"}`. But, if the user calls "*/static/easy/anymore/moremore*", this will not match as well.
 
 Now you could think, that you have to write like 10 optional variables to get even the craziest call, but there is another option, coming now:
 
 ### The wildcard ###
-The wildcard is just like you know it in every other system: It's a \* and it captures everything. If you write your pattern like "*/static/\**" every request, from "*/static*" to "*/static/it/s/wildcard*" will be routed to this route-controller. And, there is something else pretty cool: If you use this pattern and the user calles "*/static/it/s/wildcard*" your *args* argument will look like: `{"*": "it/s/wildcard"}`. So, you can not only catch all strange requests, you can actually work with them as well.
+The wildcard is just like you know it in every other system: It's a \* and it captures everything. If you write your pattern like "*/static/\**" every request, from "*/static*" to "*/static/it/s/wildcard*" will be routed to this route-controller. And, there is something else pretty cool: If you use this pattern and the user calls "*/static/it/s/wildcard*" your *args* argument will look like: `{"*": "it/s/wildcard"}`. So, you can not only catch all strange requests, you can actually work with them as well.
 
 ### Warning! ###
 You can use URI-pattern like "*/\**", but this will catch EVERY request. The patterns are tried one after the other, from top to bottom. If you use the automatic optimizing of the routes, the routes may get resorted every configured interval. It's up to you to write URI-pattern, that do not block each other. Be aware of the danger and the unwanted side effects, if you write them.
