@@ -21,7 +21,9 @@ If you have any questions, something that is not clear or is even missing, write
 
 ### How to ###
 * Configure the nodgine with JSON
-* Using load-paths
+* [Using load-paths](https://github.com/sateffen/nodgine/wiki/Using-load-paths)
+    * [Registering your load-path](https://github.com/sateffen/nodgine/wiki/Using-load-paths#registering-your-load-path)
+    * [Load your code](https://github.com/sateffen/nodgine/wiki/Using-load-paths#load-your-code)
 * [Using GET, POST and COOKIE data](https://github.com/sateffen/nodgine/wiki/Using-GET,-POST-and-COOKIE-data)
     * [Accessing the raw-data](https://github.com/sateffen/nodgine/wiki/Using-GET,-POST-and-COOKIE-data#accessing-the-raw-data)
     * [Parsing the GET and POST](https://github.com/sateffen/nodgine/wiki/Using-GET,-POST-and-COOKIE-data#parsing-the-get-and-post)
