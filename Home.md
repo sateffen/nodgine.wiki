@@ -52,7 +52,7 @@ If you have any questions, something that is not clear or is even missing, write
     * [Using socket.io for WebSockets](https://github.com/sateffen/nodgine/wiki/Working-with-WebSockets#using-socketio-for-websockets)
 
 ### API Documentation ###
-* [Nodgine](https://github.com/sateffen/nodgine/wiki/Nodgine)
+* Nodgine
 * $APPLICATION
 * $ROUTER
 * $SERVICE
