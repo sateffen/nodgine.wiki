@@ -74,3 +74,4 @@ If you have any questions, something that is not clear or is even missing, write
 * [Version 0.2.2](https://github.com/sateffen/nodgine/wiki/Changelog-for-version-0.2.2)
 * [Version 0.2.3](https://github.com/sateffen/nodgine/wiki/Changelog-for-version-0.2.3)
 * [Version 0.2.4](https://github.com/sateffen/nodgine/wiki/Changelog-for-version-0.2.4)
+* [Version 0.3](https://github.com/sateffen/nodgine/wiki/Changelog-for-version-0.3)
