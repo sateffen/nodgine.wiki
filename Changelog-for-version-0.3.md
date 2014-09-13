@@ -1,9 +1,3 @@
-***
-
-**This is a preview, nothing final yet!**
-
-***
-
 This release is one step closer to the version 1.0 and adds some new and needed features. Addtionally some functions are deprecated now, so read closely to get what you need to use this and the future versions.
 
 ## Changes ##
