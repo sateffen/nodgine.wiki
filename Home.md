@@ -55,11 +55,11 @@ If you have any questions, something that is not clear or is even missing, write
     * [Using socket.io for WebSockets](https://github.com/sateffen/nodgine/wiki/Working-with-WebSockets#using-socketio-for-websockets)
 
 ### API Documentation ###
-* Nodgine
-* $APPLICATION
-* $ROUTER
-* $SERVICE
-* $LOGGER
+* [Nodgine](https://github.com/sateffen/nodgine/wiki/Nodgine)
+* [$APPLICATION](https://github.com/sateffen/nodgine/wiki/$APPLICATION)
+* [$ROUTER](https://github.com/sateffen/nodgine/wiki/$ROUTER)
+* [$SERVICE](https://github.com/sateffen/nodgine/wiki/$SERVICE)
+* [$LOGGER](https://github.com/sateffen/nodgine/wiki/$LOGGER)
 * request
 * response
 
