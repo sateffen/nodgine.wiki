@@ -14,22 +14,22 @@ This is the bootstrap for the nodgine module
 
 <a name="module_Nodgine.$APPLICATION"></a>
 ##Nodgine.$APPLICATION
-An instance of $APPLICATION
+An instance of [$APPLICATION](https://github.com/sateffen/nodgine/wiki/%24APPLICATION)
 
 **Type**: `$APPLICATION`  
 <a name="module_Nodgine.$ROUTER"></a>
 ##Nodgine.$ROUTER
-An instance of $ROUTER
+An instance of [$ROUTER](https://github.com/sateffen/nodgine/wiki/%24ROUTER)
 
 **Type**: `$ROUTER`  
 <a name="module_Nodgine.$LOGGER"></a>
 ##Nodgine.$LOGGER
-An instance of $LOGGER
+An instance of [$LOGGER](https://github.com/sateffen/nodgine/wiki/%24LOGGER)
 
 **Type**: `$LOGGER`  
 <a name="module_Nodgine.$SERVICE"></a>
 ##Nodgine.$SERVICE
-An instance of $SERVICE
+An instance of [$SERVICE](https://github.com/sateffen/nodgine/wiki/%24SERVICE)
 
 **Type**: `$SERVICE`  
 <a name="module_Nodgine.globalize"></a>
