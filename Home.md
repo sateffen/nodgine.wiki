@@ -20,7 +20,10 @@ If you have any questions, something that is not clear or is even missing, write
 * [What is a service](https://github.com/sateffen/nodgine/wiki/What-is-a-service)
 
 ### How to ###
-* Configure the nodgine with JSON
+* [Configure the nodgine with JSON](https://github.com/sateffen/nodgine/wiki/Configure-the-nodgine-with-JSON)
+    * [Example JSON](https://github.com/sateffen/nodgine/wiki/Configure-the-nodgine-with-JSON#example-json)
+    * [Setting up your JSON from code](https://github.com/sateffen/nodgine/wiki/Configure-the-nodgine-with-JSON#setting-up-your-json-from-code)
+    * [Using the commandline tool](https://github.com/sateffen/nodgine/wiki/Configure-the-nodgine-with-JSON#using-the-commandline-tool)
 * [Using load-paths](https://github.com/sateffen/nodgine/wiki/Using-load-paths)
     * [Registering your load-path](https://github.com/sateffen/nodgine/wiki/Using-load-paths#registering-your-load-path)
     * [Load your code](https://github.com/sateffen/nodgine/wiki/Using-load-paths#load-your-code)
