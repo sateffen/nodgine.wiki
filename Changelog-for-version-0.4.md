@@ -12,6 +12,7 @@ This is a preview of a changelog, the real changes might differ in the future.
 
 * **Changed testing system**: Now the testing system is not based on nodeunit anymore, it uses mocha instead. I wrote a complete new test spec in bdd expect style, using mocha and chai. This new test suite helps me with test coverage and is much better readable than the nodeunit tests. Writing tests is much easier for me, so it helps to prevent stupid mistakes and ensures API stability.
 * **Restructured the repository**: The repository looked some kind of messy, so I restructured it. Now it's much better maintainable for me.
+* **Arrays and null are not valid services anymore**: In old versions arrays and null were valid services. This was a bug, so now it's thrown as error.
 
 ## Breaking changes ##
 
