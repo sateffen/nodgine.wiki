@@ -16,3 +16,4 @@ This is a preview of a changelog, the real changes might differ in the future.
 ## Breaking changes ##
 
 * **$SERVICE.getServicesByType now returns only the services**: Yes, you read right. `$SERVICE.getServicesByType` now returns an array containing only the direct services, not wrapped objects. It was some kind of confusing for myself, that I returned wrapping objects on that, so I changed this to a more intuitive way.
+* **$SERVICE.getServicesByType is now case-sensitive**: Before version 0.4 `$SERVICE.getServicesByType` was not case-sensitive. Now it is case-sensitive, because this is more logical.
