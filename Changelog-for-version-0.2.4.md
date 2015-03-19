@@ -1,1 +1,0 @@
-This release fixes a bug with the nodgine on linux systems.
