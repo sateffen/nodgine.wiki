@@ -1,1 +1,0 @@
-This is the first version of this framework, so there is no changelog :-P
