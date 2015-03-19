@@ -1,5 +1,0 @@
-Here I'll tell you, what the heck the preprocessor and the postprocessor are. I want to tell you first, why this functions are included, and than it's easier to get, what this is exactly.
-
-So, when I developed my servers there were tasks, that had to be done every single request. They were simple, like preparing the post-data, verifing the session or simply gzip all data sent. You could require a script, call a function, in every single route-controller, but this is not a good, maintainable way. 
-
-My solution for a good and maintainable way doing this every request again are the preprocessor and the postprocessor. You can register your functions for preprocessing and postprocessing requests like wrote [here](https://github.com/sateffen/nodgine/wiki/Writing-a-preprocessor) and [here](https://github.com/sateffen/nodgine/wiki/Writing-a-postprocessor). This functions will be called before (pre) and after (post) every single request. This function does not influence your route-controller in any way. You code your route-controller like there is nothing, and add functions for preprocessing and postprocessing, without changing a route-controller.
